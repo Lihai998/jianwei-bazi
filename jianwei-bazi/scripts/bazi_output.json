@@ -1,0 +1,345 @@
+{
+  "input": {
+    "year": 2000,
+    "month": 9,
+    "day": 9,
+    "hour": 9,
+    "minute": 0,
+    "gender": "男",
+    "is_lunar": false,
+    "city": "北京"
+  },
+  "calendar": {
+    "solar_date": "2000年9月9日",
+    "lunar_date": "2000年8月12日",
+    "jieqi": null
+  },
+  "analysis": {
+    "bazi": {
+      "year": {
+        "gan": "庚",
+        "zhi": "辰"
+      },
+      "month": {
+        "gan": "乙",
+        "zhi": "酉"
+      },
+      "day": {
+        "gan": "庚",
+        "zhi": "午"
+      },
+      "hour": {
+        "gan": "辛",
+        "zhi": "巳"
+      }
+    },
+    "gender": "男",
+    "solar_date": "2000年9月9日",
+    "lunar_date": "2000年8月12日",
+    "ri_gan": "庚",
+    "ri_zhi": "午",
+    "ri_wuxing": "金",
+    "ri_yinyang": "阳",
+    "pillars": {
+      "year": {
+        "gan": "庚",
+        "zhi": "辰",
+        "gan_wuxing": "金",
+        "zhi_wuxing": "土",
+        "gan_yinyang": "阳",
+        "shishen": "比肩",
+        "shishen_short": "比",
+        "cang_gan": [
+          {
+            "gan": "戊",
+            "shishen": "偏印",
+            "shishen_short": "枭",
+            "wuxing": "土"
+          },
+          {
+            "gan": "乙",
+            "shishen": "正财",
+            "shishen_short": "正财",
+            "wuxing": "木"
+          },
+          {
+            "gan": "癸",
+            "shishen": "伤官",
+            "shishen_short": "伤",
+            "wuxing": "水"
+          }
+        ],
+        "nayin": "白蜡金",
+        "shengxiao": "龙"
+      },
+      "month": {
+        "gan": "乙",
+        "zhi": "酉",
+        "gan_wuxing": "木",
+        "zhi_wuxing": "金",
+        "gan_yinyang": "阴",
+        "shishen": "正财",
+        "shishen_short": "正财",
+        "cang_gan": [
+          {
+            "gan": "辛",
+            "shishen": "劫财",
+            "shishen_short": "劫",
+            "wuxing": "金"
+          }
+        ],
+        "nayin": "泉中水",
+        "shengxiao": "鸡"
+      },
+      "day": {
+        "gan": "庚",
+        "zhi": "午",
+        "gan_wuxing": "金",
+        "zhi_wuxing": "火",
+        "gan_yinyang": "阳",
+        "shishen": "比肩",
+        "shishen_short": "比",
+        "cang_gan": [
+          {
+            "gan": "丁",
+            "shishen": "正官",
+            "shishen_short": "官",
+            "wuxing": "火"
+          },
+          {
+            "gan": "己",
+            "shishen": "正印",
+            "shishen_short": "印",
+            "wuxing": "土"
+          }
+        ],
+        "nayin": "路旁土",
+        "shengxiao": "马"
+      },
+      "hour": {
+        "gan": "辛",
+        "zhi": "巳",
+        "gan_wuxing": "金",
+        "zhi_wuxing": "火",
+        "gan_yinyang": "阴",
+        "shishen": "劫财",
+        "shishen_short": "劫",
+        "cang_gan": [
+          {
+            "gan": "丙",
+            "shishen": "七杀",
+            "shishen_short": "杀",
+            "wuxing": "火"
+          },
+          {
+            "gan": "庚",
+            "shishen": "比肩",
+            "shishen_short": "比",
+            "wuxing": "金"
+          },
+          {
+            "gan": "戊",
+            "shishen": "偏印",
+            "shishen_short": "枭",
+            "wuxing": "土"
+          }
+        ],
+        "nayin": "白蜡金",
+        "shengxiao": "蛇"
+      }
+    },
+    "wuxing_count": {
+      "木": 1,
+      "火": 2,
+      "土": 1,
+      "金": 4,
+      "水": 0
+    },
+    "nayins": {
+      "year": "白蜡金",
+      "month": "泉中水",
+      "day": "路旁土",
+      "hour": "白蜡金"
+    },
+    "geju": {
+      "geju_name": "劫财格",
+      "month_main_qi": "辛",
+      "month_ss": "劫财",
+      "tou_chu_patterns": [
+        "劫财"
+      ]
+    },
+    "wangshuai": {
+      "strength": "身强",
+      "score": 6,
+      "month_status": "旺",
+      "has_root": true,
+      "support_count": 3,
+      "weaken_count": 1,
+      "xi_ji": {
+        "xi_shen": [
+          "水",
+          "木",
+          "火"
+        ],
+        "ji_shen": [
+          "金",
+          "土"
+        ]
+      }
+    },
+    "tiaohou": {
+      "primary": "丁",
+      "secondary": "丙",
+      "description": "酉月金锐，丁火炼金，丙火为辅",
+      "has_primary": true,
+      "has_secondary": true,
+      "comment": "丁火为灯烛之火，主冶炼、文明。金旺得丁炼，可成器皿；寒局得丁暖，生机勃发",
+      "level": "上等 — 调候用神俱全，气候得宜，格局层次高"
+    },
+    "shensha": [],
+    "dayun": {
+      "direction": "顺排",
+      "rule": "阳年男命：阳男/阴女顺排",
+      "steps": [
+        {
+          "index": 1,
+          "ganzhi": "丙戌",
+          "gan": "丙",
+          "zhi": "戌",
+          "approx_age": "10岁",
+          "wuxing_gan": "火",
+          "wuxing_zhi": "土"
+        },
+        {
+          "index": 2,
+          "ganzhi": "丁亥",
+          "gan": "丁",
+          "zhi": "亥",
+          "approx_age": "20岁",
+          "wuxing_gan": "火",
+          "wuxing_zhi": "水"
+        },
+        {
+          "index": 3,
+          "ganzhi": "戊子",
+          "gan": "戊",
+          "zhi": "子",
+          "approx_age": "30岁",
+          "wuxing_gan": "土",
+          "wuxing_zhi": "水"
+        },
+        {
+          "index": 4,
+          "ganzhi": "己丑",
+          "gan": "己",
+          "zhi": "丑",
+          "approx_age": "40岁",
+          "wuxing_gan": "土",
+          "wuxing_zhi": "土"
+        },
+        {
+          "index": 5,
+          "ganzhi": "庚寅",
+          "gan": "庚",
+          "zhi": "寅",
+          "approx_age": "50岁",
+          "wuxing_gan": "金",
+          "wuxing_zhi": "木"
+        },
+        {
+          "index": 6,
+          "ganzhi": "辛卯",
+          "gan": "辛",
+          "zhi": "卯",
+          "approx_age": "60岁",
+          "wuxing_gan": "金",
+          "wuxing_zhi": "木"
+        },
+        {
+          "index": 7,
+          "ganzhi": "壬辰",
+          "gan": "壬",
+          "zhi": "辰",
+          "approx_age": "70岁",
+          "wuxing_gan": "水",
+          "wuxing_zhi": "土"
+        },
+        {
+          "index": 8,
+          "ganzhi": "癸巳",
+          "gan": "癸",
+          "zhi": "巳",
+          "approx_age": "80岁",
+          "wuxing_gan": "水",
+          "wuxing_zhi": "火"
+        }
+      ]
+    },
+    "liunian": {
+      "2026": {
+        "gan": "丙",
+        "zhi": "午",
+        "wuxing": "火",
+        "nayin": "天河水"
+      },
+      "2027": {
+        "gan": "丁",
+        "zhi": "未",
+        "wuxing": "火",
+        "nayin": "天河水"
+      },
+      "2028": {
+        "gan": "戊",
+        "zhi": "申",
+        "wuxing": "土",
+        "nayin": "大驿土"
+      },
+      "2029": {
+        "gan": "己",
+        "zhi": "酉",
+        "wuxing": "土",
+        "nayin": "大驿土"
+      },
+      "2030": {
+        "gan": "庚",
+        "zhi": "戌",
+        "wuxing": "金",
+        "nayin": "钗钏金"
+      }
+    },
+    "zhi_relations": [
+      {
+        "type": "六合",
+        "pillars": [
+          "month",
+          "year"
+        ],
+        "detail": "酉辰合化金"
+      }
+    ],
+    "gan_he_relations": [
+      {
+        "pillars": [
+          "month",
+          "year"
+        ],
+        "detail": "乙庚合化金"
+      },
+      {
+        "pillars": [
+          "day",
+          "month"
+        ],
+        "detail": "庚乙合化金"
+      }
+    ],
+    "career_suggestions": [
+      "水属性行业：物流、贸易、旅游、传媒、渔业、水利",
+      "木属性行业：教育、出版、医疗、园林、环保、文化创意",
+      "火属性行业：能源、餐饮、演艺、互联网、电子、军工",
+      "因正财旺盛，适合：金融、会计、传统商业、薪资阶层",
+      "因比肩旺盛，适合：合伙生意、手工艺、竞技、劳动密集型"
+    ]
+  }
+}
